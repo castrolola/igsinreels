@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Chirimbolo",
+    "slug": "IGSinReels",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "igsinreels",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lolacastro.igsinreels"
+    },
+    "android": {
+      "package": "com.lolacastro.igsinreels",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/images/logo.png"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/logo.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "582c0f88-19cc-4df3-a570-b3c0187b29f7"
+      }
+    },
+    "owner": "lolacastro"
+  }
+}
